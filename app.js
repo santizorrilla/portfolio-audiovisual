@@ -9,7 +9,7 @@ const works=[
 {id:'7051',duration:'0:21'},
 {id:'7052',duration:'0:29'},
 {id:'7043',duration:'0:28'},
-{id:'sjoBChVxdg8',duration:'2:25',type:'youtube'},
+{id:'YcAZQ8nXdmQ',duration:'2:10',type:'youtube'},
 {id:'YlfFZgKvoEQ',duration:'3:41',type:'youtube'},
 {id:'uJPeAl3XGLU',duration:'1:57',type:'youtube'},
 {id:'ml-SpwjKDPU',duration:'2:41',type:'youtube'},
